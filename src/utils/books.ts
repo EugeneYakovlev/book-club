@@ -103,3 +103,22 @@ export function getControversyLevel(value: number) {
 
   return 6;
 }
+/**
+ * Places by club average, best first. Books whose averages match to two
+ * decimals share a place, and the next place skips accordingly (1, 2, 2, 4).
+ */
+export function getBookPlaces(books: BookWithStats[]): Map<number, number> {
+  const rounded = (book: BookWithStats) => Math.round(book.average * 100)
+  const sorted = [...books].sort((a, b) => b.average - a.average)
+  const places = new Map<number, number>()
+
+  sorted.forEach((book, index) => {
+    const previous = sorted[index - 1]
+    const place =
+      previous && rounded(previous) === rounded(book) ? places.get(previous.id)! : index + 1
+
+    places.set(book.id, place)
+  })
+
+  return places
+}
