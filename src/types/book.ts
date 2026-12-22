@@ -10,6 +10,8 @@ export interface Book {
   year: number,
   discussionDate: string,
   currentlyReading?: boolean,
+  /** Empty bottles counted during the discussion. */
+  beer?: number,
   ratings?: Rating[]
 }
 

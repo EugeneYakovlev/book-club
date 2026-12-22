@@ -43,6 +43,9 @@ const NavBar = () => {
   const hash = useSyncExternalStore(subscribeToHash, () => window.location.hash, () => '')
   const { isDark, toggleTheme } = useTheme()
 
+  // The club's table is a full-screen scene of its own, without the site's menu over it.
+  if (pathname === '/table') return null
+
   return (
     <header className="fixed mx-auto max-w-5xl inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 xl:px-0">
       <nav className="mx-auto flex h-14 items-center justify-center sm:justify-between rounded-2xl border border-slate-200/80 bg-white/80 px-2.5 shadow-[0_14px_35px_-22px_rgba(49,46,129,0.5)] backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/75 sm:px-3 sm:pl-8">

@@ -23,7 +23,7 @@ export const homeData = {
       description: 'Японія 1930-х років. На засніжений провінційний курорт приїжджає столичний естет Шімамура. Він уповільнюється і безцільно спостерігає за життям навколо. Його почуття коливаються між двома жінками — гейшею Комако і мовчазною красунею Йоко. Невисловлена пристрасть і безмовна туга, заховані серед снігу та споглядальної втіхи, залишають фінал відкритим — у характерному для Кавабати стилі.',
       year: 1947,
       discussionDate: '11 Dec 2026',
-      // beer: 3,
+      beer: 3,
       ratings: [
         { memberId: 1, value: 3.78, label: '' },
         { memberId: 2, value: 2.99, label: '' },
@@ -40,7 +40,7 @@ export const homeData = {
       cover: '/images/books/death.webp',
       year: 1956,
       discussionDate: '24 Nov 2026',
-      // beer: 5,
+      beer: 5,
       ratings: [
         { memberId: 1, value: 4.1, label: '' },
         { memberId: 2, value: 4.05, label: '' },
